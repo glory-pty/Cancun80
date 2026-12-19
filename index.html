@@ -38,8 +38,8 @@ img{display:block;width:100%;height:auto}
 .hero .wrap{position:relative;z-index:1;width:100%;display:flex;flex-direction:column;align-items:flex-start;padding-top:clamp(48px,8vw,72px);padding-bottom:clamp(40px,6vw,56px);color:#fff}
 .hero h1{margin:0;line-height:0}
 .hero h1 img{display:block;width:clamp(220px,56vw,320px);max-width:100%;height:auto;object-fit:contain;filter:brightness(0) invert(1);opacity:.97}
-.stripes{height:18px;background:repeating-linear-gradient(90deg,var(--sage) 0 15px,#fff 15px 32px)}
-.mark{display:flex;justify-content:center;padding:40px 0 24px;background:repeating-linear-gradient(90deg,var(--sage) 0 15px,#fff 15px 32px)}
+.stripes{height:44px;background:repeating-linear-gradient(90deg,var(--sage) 0 15px,#fff 15px 32px)}
+.mark{display:flex;justify-content:center;padding:56px 0 40px;background:repeating-linear-gradient(90deg,var(--sage) 0 15px,#fff 15px 32px)}
 .mark span{display:grid;place-items:center;width:112px;height:112px;border-radius:50%;background:#fff}
 .mark img{width:auto;height:64px}
 .hero p{margin:.5em 0 0;font-size:clamp(15px,2vw,18px);color:rgba(255,255,255,.92)}
@@ -70,8 +70,8 @@ nav a:hover{color:var(--ink)}
 
 /* Days */
 .day{margin-top:clamp(56px,9vw,104px);scroll-margin-top:64px}
-.dh{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;padding-top:28px;margin-bottom:20px}
-.dh::before{content:"";position:absolute;top:0;left:0;right:0;height:12px;border-radius:2px;background:repeating-linear-gradient(90deg,var(--sage) 0 15px,transparent 15px 32px)}
+.dh{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;padding-top:52px;margin-bottom:20px}
+.dh::before{content:"";position:absolute;top:0;left:0;right:0;height:32px;border-radius:2px;background:repeating-linear-gradient(90deg,var(--sage) 0 15px,transparent 15px 32px)}
 .dh h2{font:400 clamp(54px,11vw,104px)/.9 var(--serif);margin:0;letter-spacing:-.015em}
 .dh .k{font:italic 400 clamp(24px,4vw,36px)/1 var(--serif);color:var(--sea)}
 .day.is-today .k::after{content:" · hoy"}
@@ -106,6 +106,9 @@ figcaption{font-size:12px;color:var(--mute);margin-top:8px}
 .lab{display:block;font-size:12px;font-weight:600;color:var(--htl);margin-bottom:2px}
 .rows li.htl{background:var(--htlbg);padding-inline:14px;border-radius:4px}
 .rows li.htl strong{color:var(--htl)}
+
+.bk p{margin-top:6px}
+.bk p span{display:block}
 
 /* Lists */
 .blk{margin-top:clamp(64px,10vw,120px);padding-block:clamp(40px,6vw,64px);scroll-margin-top:64px}
@@ -172,6 +175,7 @@ a{color:var(--sea)}
 <div class="dh"><h2>Lunes 21</h2><span class="k">diciembre</span></div>
 <figure class="ph"><img src="img/pool.jpg" width="701" height="622" alt="Piscina del hotel vista desde arriba, rodeada de palmas" loading="lazy"></figure>
 <ul class="plan">
+<li class="bk"><span class="tm">Mañana</span><div><h3>Desayuno</h3><p><span>The Market: 7:00 a 11:30 am</span><span>The Press: 7:00 am a 10:00 pm</span><span>Verde: también sirve desayuno</span></p></div></li>
 <li><span class="tm">Todo el día</span><div><h3>Hotel, piscina y playa</h3><span class="st">Libre</span></div></li>
 <li><span class="tm">Noche</span><div><h3>Cena (Cleo)</h3><p>Mediterráneo, en el hotel. Hay menú kosher para quienes lo pidieron.</p><span class="st pe">Por confirmar</span></div><img class="th" src="img/cleo.jpg" width="653" height="876" alt="Interior del restaurante Cleo" loading="lazy"></li>
 <li class="htl"><span class="tm">9:00 pm</span><div><span class="lab">Actividad del hotel</span><h3>Show: Prehispanic Ancestral Notes</h3><p>Danzas y ritmos mayas y aztecas, en la Esplanade del hotel.</p></div></li>
@@ -182,6 +186,7 @@ a{color:var(--sea)}
 <div class="dh"><h2>Martes 22</h2><span class="k">diciembre</span></div>
 <figure class="ph"><img src="img/golden.jpg" width="703" height="584" alt="Terraza del bar Golden Hour del hotel al atardecer" loading="lazy"></figure>
 <ul class="plan">
+<li class="bk"><span class="tm">Mañana</span><div><h3>Desayuno</h3><p><span>The Market: 7:00 a 11:30 am</span><span>The Press: 7:00 am a 10:00 pm</span><span>Verde: también sirve desayuno</span></p></div></li>
 <li><span class="tm">Todo el día</span><div><h3>Hotel y playa</h3><span class="st">Libre</span></div></li>
 <li><span class="tm">9:37 am</span><div><h3>Golf Tee Time</h3><p>Gaby, Solly, Moi y Victor.</p></div></li>
 <li><span class="tm">Noche</span><div><h3>Cena (Lotus)</h3><p>Japonés, en el hotel.</p><span class="st pe">Por confirmar</span></div><img class="th" src="img/lotus.jpg" width="996" height="876" alt="Interior del restaurante Lotus" loading="lazy"></li>
@@ -200,6 +205,7 @@ a{color:var(--sea)}
 <figcaption>El catamarán 4 Vents</figcaption>
 </figure>
 <ul class="plan">
+<li class="bk"><span class="tm">Mañana</span><div><h3>Desayuno</h3><p><span>The Market: 7:00 a 11:30 am</span><span>The Press: 7:00 am a 10:00 pm</span><span>Verde: también sirve desayuno</span></p></div></li>
 <li><span class="tm">9:00 am</span><div><h3>Catamarán 4 Vents, de 9:00 am a 2:00 pm</h3><span class="st">Reservado</span></div></li>
 <li><span class="tm">Noche</span><div><h3>Cena (Fi’lia)</h3><p>Italiano, en el hotel.</p><span class="st pe">Por confirmar</span></div><img class="th" src="img/filia.jpg" width="772" height="876" alt="Interior del restaurante Fi’lia" loading="lazy"></li>
 <li class="htl"><span class="tm">9:00 pm</span><div><span class="lab">Actividad del hotel</span><h3>Aquaballet</h3><p>Show acuático con música y luces, en la piscina Bungalow.</p></div></li>
@@ -210,6 +216,7 @@ a{color:var(--sea)}
 <div class="dh"><h2>Jueves 24</h2><span class="k">diciembre</span></div>
 <figure class="ph"><img src="img/ilios.jpg" width="847" height="564" alt="Salón de Ilios con plantas colgantes y mesas de madera" loading="lazy"></figure>
 <ul class="plan">
+<li class="bk"><span class="tm">Mañana</span><div><h3>Desayuno</h3><p><span>The Market: 7:00 a 11:30 am</span><span>The Press: 7:00 am a 10:00 pm</span><span>Verde: también sirve desayuno</span></p></div></li>
 <li class="htl"><span class="tm">1:00 pm</span><div><span class="lab">Actividad del hotel</span><h3>Pool party con DJ Roxana</h3><p>En la piscina Twiggy, con destilados mexicanos premium. Solo adultos.</p></div></li>
 <li><span class="tm">5:00 pm</span><div><h3>Sesión de fotos con DreamArt</h3><p>En el DreamArt Lounge del SLS. Dura 45 minutos y empieza a las 5:00 en punto, así que conviene llegar a tiempo para que alcance para todos. Ropa blanca y beige; se puede mojar en la playa. Para un grupo de 24 hay que comprar mínimo 20 fotos. Las editadas llegan en 48 horas.</p><span class="st">Confirmado</span></div></li>
 <li><span class="tm">8:30 pm</span><div><h3>Cena de grupo en Ilios Greek Estiatorio</h3><p>Todo el grupo, en tres reservas a la misma hora. Blvd. Kukulcán km 13.5, Zona Hotelera, a unos 30 minutos del hotel: hay que salir a eso de las 7:45. Dan 10 minutos de tolerancia.</p><span class="st">Confirmado</span></div></li>
@@ -221,6 +228,7 @@ a{color:var(--sea)}
 <div class="dh"><h2>Viernes 25</h2><span class="k">diciembre</span></div>
 <figure class="ph tall"><img src="img/balcony.jpg" width="1053" height="876" alt="Balcón de una suite con vista al mar al amanecer" loading="lazy"></figure>
 <ul class="plan">
+<li class="bk"><span class="tm">Mañana</span><div><h3>Desayuno</h3><p><span>The Market: 7:00 a 11:30 am</span><span>The Press: 7:00 am a 10:00 pm</span><span>Verde: también sirve desayuno</span></p></div></li>
 <li><span class="tm">Mañana</span><div><h3>Check-out y salida al aeropuerto</h3><p>El mostrador de Copa cierra una hora antes de cada vuelo: 10:30 am para el CM 123 y 10:48 am para el CM 317.</p></div></li>
 <li><span class="tm">11:30 am</span><div><h3>Vuelo Copa CM 123 a Panamá</h3><p>Llega a Panamá a las 2:12 pm.</p><span class="st">Confirmado</span></div></li>
 <li><span class="tm">11:48 am</span><div><h3>Vuelo Copa CM 317 a Panamá</h3><p>Llega a Panamá a las 2:30 pm. El abordaje cierra 10 minutos antes de la salida.</p><span class="st">Confirmado</span></div></li>
@@ -265,6 +273,7 @@ a{color:var(--sea)}
 <h2>Para tener en cuenta</h2>
 <ul class="rows">
 <li class="htl"><strong>Actividad del hotel: para los niños, todos los días</strong><span>Coati Kids Club para 4 a 12 años, de 10 am a 6 pm. Teen Lounge para 12 a 17 años, de 12 m a 9 pm.</span></li>
+<li><strong>Desayuno</strong><span>En The Market, el buffet del hotel. El desayuno kosher ahí es de 7:00 a 11:30 am todos los días. The Press (café) abre de 7:00 am a 10:00 pm, y Verde (jugos) también sirve desayuno.</span></li>
 <li><strong>Antes de volar</strong><span>Check-in online 24 horas antes. Copa pide completar la declaración de los CDC antes del vuelo.</span></li>
 <li><strong>Cancelación en Ilios</strong><span>Si no llegan, o cancelan con menos de 24 horas, cobran $1,000 por persona.</span></li>
 </ul>
