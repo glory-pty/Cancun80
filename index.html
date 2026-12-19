@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Itinerario Cancún - Los 80 del Abuelo</title>
+<meta name="claude:search" content="Itinerario de viaje día por día para unas vacaciones de playa en diciembre en un resort de Playa Mujeres. Fotos grandes por día del hotel, restaurantes, catamarán y cena de grupo, con horarios, vuelos y lo que falta confirmar. Diseño editorial moderno, blanco y tinta con acento turquesa, pensado para el celular. Agenda de viaje, plan de vacaciones.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c1214);
+--ink:light-dark(#0e1416,#eef2f2);
+--mute:light-dark(#5f6b6e,#9aa8aa);
+--faint:light-dark(#e2ebe6,#1f2b26);
+--panel:light-dark(#eef5f1,#121c18);
+--sage:#d2e4da;
+--sea:light-dark(#4e7a6b,#8fbfac);
+--ok:light-dark(#4e7a6b,#8fbfac);
+--pe:light-dark(#b8740a,#f0b357);
+--htl:light-dark(#a65a72,#e9a6bb);
+--htlbg:light-dark(#f8edf0,#2a1820);
+--serif:"Instrument Serif",Georgia,serif;
+--sans:"Inter Tight",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+img{display:block;width:100%;height:auto}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:max(5vw,18px)}
+
+/* Hero */
+.hero{position:relative;display:flex;align-items:center;min-height:clamp(460px,62svh,620px);overflow:hidden;background:#2f4a41}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,46,38,.38),rgba(24,46,38,.5) 50%,rgba(24,46,38,.7))}
+.hero .wrap{position:relative;z-index:1;width:100%;display:flex;flex-direction:column;align-items:flex-start;padding-top:clamp(48px,8vw,72px);padding-bottom:clamp(40px,6vw,56px);color:#fff}
+.hero h1{margin:0;line-height:0}
+.hero h1 img{display:block;width:clamp(220px,56vw,320px);max-width:100%;height:auto;object-fit:contain;filter:brightness(0) invert(1);opacity:.97}
+.stripes{height:18px;background:repeating-linear-gradient(90deg,var(--sage) 0 15px,#fff 15px 32px)}
+.mark{display:flex;justify-content:center;padding:40px 0 24px;background:repeating-linear-gradient(90deg,var(--sage) 0 15px,#fff 15px 32px)}
+.mark span{display:grid;place-items:center;width:112px;height:112px;border-radius:50%;background:#fff}
+.mark img{width:auto;height:64px}
+.hero p{margin:.5em 0 0;font-size:clamp(15px,2vw,18px);color:rgba(255,255,255,.92)}
+.hero .cel{margin-top:.8em;font:italic 400 clamp(24px,4.2vw,36px)/1.15 var(--serif);color:#fff}
+.hero .cnt{display:inline-block;margin-top:14px;font-size:14px;font-weight:500;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:7px 14px}
+.hero .cnt:empty{display:none}
+
+/* Nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--faint)}
+nav .scroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;max-width:1040px;margin:0 auto;padding:0 max(5vw,18px)}
+nav .scroll::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;color:var(--mute);font-weight:500;font-size:15px;padding:0 12px;min-height:52px;display:flex;align-items:center;border-bottom:2px solid transparent}
+nav a:first-child{padding-left:0}
+nav a.today{color:var(--ink);border-bottom-color:var(--sea)}
+nav a:hover{color:var(--ink)}
+
+/* Summary */
+.sum{display:grid;grid-template-columns:1fr;gap:0;margin-top:clamp(28px,5vw,48px)}
+.sum .vh{display:flex;align-items:center;gap:10px;padding:0 0 12px;border:0;color:var(--sea);font:400 34px/1 var(--serif)}
+.sum .vh svg{width:26px;height:26px;flex:none;transform:rotate(45deg)}
+.sum>div:not(.vh){border-top:1px solid var(--ink)}
+.sum>div:not(.vh)+div:not(.vh){border-top-color:var(--faint)}
+@media (min-width:700px){.sum{grid-template-columns:repeat(3,1fr)}.sum .vh{grid-column:1/3}.sum>div:not(.vh)+div:not(.vh){border-top-color:var(--ink)}}
+.sum div{padding:16px 20px 18px 0;border-bottom:1px solid var(--faint)}
+.sum b{display:block;font-size:13px;font-weight:500;color:var(--mute)}
+.sum .v{font:400 30px/1.1 var(--serif);margin:6px 0 4px}
+.sum small{font-size:14px;color:var(--mute)}
+
+/* Days */
+.day{margin-top:clamp(56px,9vw,104px);scroll-margin-top:64px}
+.dh{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;padding-top:28px;margin-bottom:20px}
+.dh::before{content:"";position:absolute;top:0;left:0;right:0;height:12px;border-radius:2px;background:repeating-linear-gradient(90deg,var(--sage) 0 15px,transparent 15px 32px)}
+.dh h2{font:400 clamp(54px,11vw,104px)/.9 var(--serif);margin:0;letter-spacing:-.015em}
+.dh .k{font:italic 400 clamp(24px,4vw,36px)/1 var(--serif);color:var(--sea)}
+.day.is-today .k::after{content:" · hoy"}
+figure{margin:0}
+.ph{position:relative;overflow:hidden;border-radius:4px;background:var(--panel)}
+.ph img{aspect-ratio:16/10;object-fit:cover}
+@media (max-width:620px){.ph img{aspect-ratio:4/3}}
+.ph.tall img{object-position:center 35%}
+figcaption{font-size:12px;color:var(--mute);margin-top:8px}
+.duo{display:grid;grid-template-columns:1.25fr 1fr;gap:8px}
+.duo img{aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+@media (max-width:620px){.duo{grid-template-columns:1fr 1fr}}
+
+.plan{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--faint)}
+.plan li{display:grid;grid-template-columns:104px 1fr auto;gap:4px 20px;align-items:start;padding:18px 0;border-bottom:1px solid var(--faint)}
+.tm{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;padding-top:2px}
+.plan h3{font:600 18px/1.3 var(--sans);margin:0}
+.plan p{margin:4px 0 0;color:var(--mute);font-size:15px;max-width:60ch}
+.st{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;color:var(--mute);white-space:nowrap;margin-top:8px}
+.st::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.st.pe::before{background:var(--pe)}
+.th{width:96px;height:96px;object-fit:cover;border-radius:4px}
+@media (max-width:620px){
+ .plan li{grid-template-columns:1fr 76px;gap:2px 14px}
+ .tm{grid-column:1/-1;color:var(--sea);font-size:14px}
+ .th{width:76px;height:76px;grid-row:2/span 2;grid-column:2}
+ .plan li:not(:has(.th))>div{grid-column:1/-1}
+}
+
+.plan li.htl{background:var(--htlbg);border-bottom:1px solid var(--bg);padding-inline:14px;border-radius:4px}
+.htl .tm{color:var(--htl)}
+.lab{display:block;font-size:12px;font-weight:600;color:var(--htl);margin-bottom:2px}
+.rows li.htl{background:var(--htlbg);padding-inline:14px;border-radius:4px}
+.rows li.htl strong{color:var(--htl)}
+
+/* Lists */
+.blk{margin-top:clamp(64px,10vw,120px);padding-block:clamp(40px,6vw,64px);scroll-margin-top:64px}
+.blk.tint{background:var(--panel)}
+.blk h2{font:400 clamp(36px,6vw,52px)/1 var(--serif);margin:0 0 20px}
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:4px 24px;padding:16px 0;border-bottom:1px solid var(--faint)}
+.rows strong{font-weight:600}
+.rows span{color:var(--mute)}
+@media (max-width:620px){.rows li{grid-template-columns:1fr}}
+.blk h3{font:600 15px/1.3 var(--sans);color:var(--sea);margin:32px 0 10px}
+.blk h3:first-of-type{margin-top:0}
+footer{padding:28px 0 48px;color:var(--mute);font-size:13px}
+a{color:var(--sea)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<img src="img/aerial.jpg" width="1171" height="876" alt="Vista aérea de la playa y la piscina del SLS Playa Mujeres">
+<div class="wrap">
+<h1><img src="img/logo-abuelo-8olly.png" width="1200" height="680" alt="80 Abuelo Solly"></h1>
+<p class="cel">Celebrando los 80 del abuelo Solly</p>
+<p>Cancún · 20 al 25 de diciembre · SLS Playa Mujeres</p>
+<span class="cnt" id="cnt"></span>
+</div>
+</header>
+<div class="stripes" aria-hidden="true"></div>
+
+<nav><div class="scroll">
+<a href="#d20" data-d="2026-12-20">Dom 20</a>
+<a href="#d21" data-d="2026-12-21">Lun 21</a>
+<a href="#d22" data-d="2026-12-22">Mar 22</a>
+<a href="#d23" data-d="2026-12-23">Mié 23</a>
+<a href="#d24" data-d="2026-12-24">Jue 24</a>
+<a href="#d25" data-d="2026-12-25">Vie 25</a>
+<a href="#maleta">Qué llevar</a>
+<a href="#vuelos">Vuelos</a>
+<a href="#notas">Notas</a>
+</div></nav>
+
+<main class="wrap">
+
+<div class="sum">
+<div class="vh"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><span>Vuelos</span></div>
+<div><b>Ida</b><div class="v">Dom 20</div><small>Copa CM 113 a las 10:08 am y CM 324 a las 12:45 pm</small></div>
+<div><b>Regreso</b><div class="v">Vie 25</div><small>Copa CM 123 a las 11:30 am y CM 317 a las 11:48 am</small></div>
+<div><b>Hotel</b><div class="v">SLS Playa Mujeres</div><small>Todo el viaje</small></div>
+</div>
+
+<section class="day" id="d20" data-d="2026-12-20">
+<div class="dh"><h2>Domingo 20</h2><span class="k">diciembre</span></div>
+<figure class="ph"><img src="img/beach.jpg" width="998" height="665" alt="Playa del SLS Playa Mujeres con camastros y palmeras" loading="lazy"></figure>
+<ul class="plan">
+<li><span class="tm">10:08 am</span><div><h3>Vuelo Copa CM 113 a Cancún</h3><p>Sale de Panamá y llega a Cancún a la 1:03 pm. El check-in online abre 24 horas antes.</p><span class="st">Confirmado</span></div></li>
+<li><span class="tm">12:45 pm</span><div><h3>Vuelo Copa CM 324 a Cancún</h3><p>Sale de Panamá y llega a Cancún a las 3:36 pm. El check-in online abre 24 horas antes.</p><span class="st">Confirmado</span></div></li>
+<li><span class="tm">Tarde</span><div><h3>Check-in en el SLS Playa Mujeres</h3><span class="st">Confirmado</span></div></li>
+<li><span class="tm">Noche</span><div><h3>Cena (Caracol)</h3><p>Cocina mexicana, en el hotel.</p><span class="st pe">Por confirmar</span></div><img class="th" src="img/caracol.jpg" width="583" height="700" alt="Interior del restaurante Caracol" loading="lazy"></li>
+</ul>
+</section>
+
+<section class="day" id="d21" data-d="2026-12-21">
+<div class="dh"><h2>Lunes 21</h2><span class="k">diciembre</span></div>
+<figure class="ph"><img src="img/pool.jpg" width="701" height="622" alt="Piscina del hotel vista desde arriba, rodeada de palmas" loading="lazy"></figure>
+<ul class="plan">
+<li><span class="tm">Todo el día</span><div><h3>Hotel, piscina y playa</h3><span class="st">Libre</span></div></li>
+<li><span class="tm">Noche</span><div><h3>Cena (Cleo)</h3><p>Mediterráneo, en el hotel. Hay menú kosher para quienes lo pidieron.</p><span class="st pe">Por confirmar</span></div><img class="th" src="img/cleo.jpg" width="653" height="876" alt="Interior del restaurante Cleo" loading="lazy"></li>
+<li class="htl"><span class="tm">9:00 pm</span><div><span class="lab">Actividad del hotel</span><h3>Show: Prehispanic Ancestral Notes</h3><p>Danzas y ritmos mayas y aztecas, en la Esplanade del hotel.</p></div></li>
+</ul>
+</section>
+
+<section class="day" id="d22" data-d="2026-12-22">
+<div class="dh"><h2>Martes 22</h2><span class="k">diciembre</span></div>
+<figure class="ph"><img src="img/golden.jpg" width="703" height="584" alt="Terraza del bar Golden Hour del hotel al atardecer" loading="lazy"></figure>
+<ul class="plan">
+<li><span class="tm">Todo el día</span><div><h3>Hotel y playa</h3><span class="st">Libre</span></div></li>
+<li><span class="tm">9:37 am</span><div><h3>Golf Tee Time</h3><p>Gaby, Solly, Moi y Victor.</p></div></li>
+<li><span class="tm">Noche</span><div><h3>Cena (Lotus)</h3><p>Japonés, en el hotel.</p><span class="st pe">Por confirmar</span></div><img class="th" src="img/lotus.jpg" width="996" height="876" alt="Interior del restaurante Lotus" loading="lazy"></li>
+<li class="htl"><span class="tm">9:00 pm</span><div><span class="lab">Actividad del hotel</span><h3>Show Steampunk</h3><p>Show de teatro y fantasía retro-futurista, en la Esplanade del hotel.</p></div></li>
+</ul>
+</section>
+
+<section class="day" id="d23" data-d="2026-12-23">
+<div class="dh"><h2>Miércoles 23</h2><span class="k">diciembre</span></div>
+<figure>
+<div class="ph"><img src="img/cat-exterior.jpg" width="1280" height="720" alt="Catamarán 4 Vents navegando en agua turquesa" loading="lazy"></div>
+<div class="duo" style="margin-top:8px">
+<img src="img/cat-cubierta.jpg" width="1280" height="853" alt="Cubierta techada del catamarán 4 Vents" loading="lazy">
+<img src="img/cat-interior.jpg" width="890" height="531" alt="Interior del catamarán 4 Vents" loading="lazy">
+</div>
+<figcaption>El catamarán 4 Vents</figcaption>
+</figure>
+<ul class="plan">
+<li><span class="tm">9:00 am</span><div><h3>Catamarán 4 Vents, de 9:00 am a 2:00 pm</h3><span class="st">Reservado</span></div></li>
+<li><span class="tm">Noche</span><div><h3>Cena (Fi’lia)</h3><p>Italiano, en el hotel.</p><span class="st pe">Por confirmar</span></div><img class="th" src="img/filia.jpg" width="772" height="876" alt="Interior del restaurante Fi’lia" loading="lazy"></li>
+<li class="htl"><span class="tm">9:00 pm</span><div><span class="lab">Actividad del hotel</span><h3>Aquaballet</h3><p>Show acuático con música y luces, en la piscina Bungalow.</p></div></li>
+</ul>
+</section>
+
+<section class="day" id="d24" data-d="2026-12-24">
+<div class="dh"><h2>Jueves 24</h2><span class="k">diciembre</span></div>
+<figure class="ph"><img src="img/ilios.jpg" width="847" height="564" alt="Salón de Ilios con plantas colgantes y mesas de madera" loading="lazy"></figure>
+<ul class="plan">
+<li class="htl"><span class="tm">1:00 pm</span><div><span class="lab">Actividad del hotel</span><h3>Pool party con DJ Roxana</h3><p>En la piscina Twiggy, con destilados mexicanos premium. Solo adultos.</p></div></li>
+<li><span class="tm">5:00 pm</span><div><h3>Sesión de fotos con DreamArt</h3><p>En el DreamArt Lounge del SLS. Dura 45 minutos y empieza a las 5:00 en punto, así que conviene llegar a tiempo para que alcance para todos. Ropa blanca y beige; se puede mojar en la playa. Para un grupo de 24 hay que comprar mínimo 20 fotos. Las editadas llegan en 48 horas.</p><span class="st">Confirmado</span></div></li>
+<li><span class="tm">8:30 pm</span><div><h3>Cena de grupo en Ilios Greek Estiatorio</h3><p>Todo el grupo, en tres reservas a la misma hora. Blvd. Kukulcán km 13.5, Zona Hotelera, a unos 30 minutos del hotel: hay que salir a eso de las 7:45. Dan 10 minutos de tolerancia.</p><span class="st">Confirmado</span></div></li>
+<li><span class="tm">Después</span><div><h3>Coco Bongo</h3><p>Los jóvenes van después de Ilios. Al día siguiente los vuelos salen a las 11:30 y 11:48 am.</p></div></li>
+</ul>
+</section>
+
+<section class="day" id="d25" data-d="2026-12-25">
+<div class="dh"><h2>Viernes 25</h2><span class="k">diciembre</span></div>
+<figure class="ph tall"><img src="img/balcony.jpg" width="1053" height="876" alt="Balcón de una suite con vista al mar al amanecer" loading="lazy"></figure>
+<ul class="plan">
+<li><span class="tm">Mañana</span><div><h3>Check-out y salida al aeropuerto</h3><p>El mostrador de Copa cierra una hora antes de cada vuelo: 10:30 am para el CM 123 y 10:48 am para el CM 317.</p></div></li>
+<li><span class="tm">11:30 am</span><div><h3>Vuelo Copa CM 123 a Panamá</h3><p>Llega a Panamá a las 2:12 pm.</p><span class="st">Confirmado</span></div></li>
+<li><span class="tm">11:48 am</span><div><h3>Vuelo Copa CM 317 a Panamá</h3><p>Llega a Panamá a las 2:30 pm. El abordaje cierra 10 minutos antes de la salida.</p><span class="st">Confirmado</span></div></li>
+</ul>
+</section>
+</main>
+
+<section class="blk" id="maleta"><div class="wrap">
+<h2>Qué llevar</h2>
+<h3>Día por día</h3>
+<ul class="rows">
+<li><strong>Dom 20 · Viaje y llegada</strong><span>Ropa cómoda para el avión. En la noche, resort chic para Caracol.</span></li>
+<li><strong>Lun 21 · Playa y piscina</strong><span>Traje de baño y cover-up. En la noche, ropa casual para Cleo.</span></li>
+<li><strong>Mar 22 · Playa y piscina</strong><span>Traje de baño y cover-up. En la noche, resort chic para Lotus.</span></li>
+<li><strong>Mié 23 · Catamarán</strong><span>Traje de baño, bloqueador, gorra y lentes de sol. En la noche, resort chic para Fi’lia.</span></li>
+<li><strong>Jue 24 · Fotos y cena fuera</strong><span>Blanco o beige para las fotos de las 5 pm. Algo arreglado para Ilios. Para Coco Bongo, ropa de fiesta y zapatos cómodos.</span></li>
+<li><strong>Vie 25 · Regreso</strong><span>Maleta lista la noche antes, porque se sale temprano al aeropuerto.</span></li>
+</ul>
+<h3>Lista</h3>
+<ul class="rows">
+<li><strong>Documentos</strong><span>Pasaporte, pase de abordar, tarjeta y algo de efectivo.</span></li>
+<li><strong>Playa y piscina</strong><span>2 o 3 trajes de baño, cover-up o pareo, sandalias, gorra o sombrero, lentes de sol y bloqueador.</span></li>
+<li><strong>Catamarán</strong><span>Bolsa impermeable para el celular, toalla y pastilla para el mareo si a alguien le da.</span></li>
+<li><strong>Fotos del jueves</strong><span>Un conjunto blanco o beige por persona. Se puede mojar en la playa.</span></li>
+<li><strong>Noches</strong><span>El hotel pide resort chic en Caracol, Lotus y Fi’lia: vestidos, lino o conjuntos arreglados. En Cleo es casual.</span></li>
+<li><strong>Otros</strong><span>Cargadores, medicinas personales, repelente y after-sun. Los enchufes en México son como los de Panamá, así que no hace falta adaptador.</span></li>
+<li><strong>Equipaje</strong><span>Cada quien revise su boleto. En la tarifa Economy Basic de Copa va una maleta de 23 kg, un carry-on de 10 kg y un artículo personal.</span></li>
+</ul>
+</div></section>
+
+<section class="blk tint" id="vuelos"><div class="wrap">
+<h2>Quién va en cada vuelo</h2>
+<ul class="rows">
+<li><strong>Ida · CM 113</strong><span>Gabriel Setton, Gloria, Natalie, Tamar, Lea Yael, Isaac, Raquel, Victor, Salomon Setton, Lea Setton, Salomon Ilan y Lea Michelle</span></li>
+<li><strong>Ida · CM 324</strong><span>Joseph, Monica, Andre, Salomon Joseph, Shela, Levy, el bebé, Ilan, Leonor, Gabriel Ilan y Moises</span></li>
+<li><strong>Regreso · CM 123</strong><span>Joseph, Monica, Andre, Salomon Joseph, Shela, Levy, el bebé, Ilan, Leonor, Gabriel Ilan, Moises, Salomon Ilan y Lea Michelle</span></li>
+<li><strong>Regreso · CM 317</strong><span>Gabriel Setton, Gloria, Natalie, Tamar, Lea Yael, Isaac, Raquel, Victor, Salomon Setton y Lea Setton</span></li>
+</ul>
+</div></section>
+
+<section class="blk" id="notas"><div class="wrap">
+<h2>Para tener en cuenta</h2>
+<ul class="rows">
+<li class="htl"><strong>Actividad del hotel: para los niños, todos los días</strong><span>Coati Kids Club para 4 a 12 años, de 10 am a 6 pm. Teen Lounge para 12 a 17 años, de 12 m a 9 pm.</span></li>
+<li><strong>Antes de volar</strong><span>Check-in online 24 horas antes. Copa pide completar la declaración de los CDC antes del vuelo.</span></li>
+<li><strong>Cancelación en Ilios</strong><span>Si no llegan, o cancelan con menos de 24 horas, cobran $1,000 por persona.</span></li>
+</ul>
+<footer>Se actualiza a medida que se confirman cosas.</footer>
+</div></section>
+<div class="mark" aria-hidden="true"><span><img src="img/logo-8.png" width="707" height="1298" alt=""></span></div>
+
+<script>
+{
+const p=n=>String(n).padStart(2,'0');
+const d=new Date();
+const t=`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`;
+for(const el of document.querySelectorAll('[data-d]')){if(el.dataset.d===t)el.classList.add(el.tagName==='A'?'today':'is-today')}
+const start=new Date(2026,11,20),today=new Date(d.getFullYear(),d.getMonth(),d.getDate());
+const n=Math.round((start-today)/864e5);
+const c=document.getElementById('cnt');
+if(n>1)c.textContent=`Faltan ${n} días`;else if(n===1)c.textContent='Mañana nos vamos';
+}
+</script>
+</body>
+</html>
