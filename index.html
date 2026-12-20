@@ -26,7 +26,7 @@
 --sans:"Inter Tight",system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+html{scroll-padding-top:104px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
 img{display:block;width:100%;height:auto}
 .wrap{max-width:1040px;margin:0 auto;padding-inline:max(5vw,18px)}
@@ -49,12 +49,15 @@ img{display:block;width:100%;height:auto}
 
 /* Nav */
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--faint)}
+nav .top{display:flex;align-items:center;height:44px;padding-inline:max(5vw,18px,calc((100% - 1040px)/2 + 18px));background:repeating-linear-gradient(90deg,var(--sage) 0 15px,#fff 15px 32px)}
+nav .top a{display:flex;align-items:center;height:32px;padding:0 14px;background:#fff;border-radius:999px}
+nav .top img{height:22px;width:auto}
 nav .scroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;max-width:1040px;margin:0 auto;padding:0 max(5vw,18px)}
 nav .scroll::-webkit-scrollbar{display:none}
-nav a{flex:none;text-decoration:none;color:var(--mute);font-weight:500;font-size:15px;padding:0 12px;min-height:52px;display:flex;align-items:center;border-bottom:2px solid transparent}
-nav a:first-child{padding-left:0}
-nav a.today{color:var(--ink);border-bottom-color:var(--sea)}
-nav a:hover{color:var(--ink)}
+nav .scroll a{flex:none;text-decoration:none;color:var(--mute);font-weight:500;font-size:15px;padding:0 12px;min-height:52px;display:flex;align-items:center;border-bottom:2px solid transparent}
+nav .scroll a:first-child{padding-left:0}
+nav .scroll a.today{color:var(--ink);border-bottom-color:var(--sea)}
+nav .scroll a:hover{color:var(--ink)}
 
 /* Summary */
 .sum{display:grid;grid-template-columns:1fr;gap:0;margin-top:clamp(28px,5vw,48px)}
@@ -69,7 +72,7 @@ nav a:hover{color:var(--ink)}
 .sum small{font-size:14px;color:var(--mute)}
 
 /* Days */
-.day{margin-top:clamp(56px,9vw,104px);scroll-margin-top:64px}
+.day{margin-top:clamp(56px,9vw,104px);scroll-margin-top:104px}
 .dh{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;padding-top:52px;margin-bottom:20px}
 .dh::before{content:"";position:absolute;top:0;left:0;right:0;height:32px;border-radius:2px;background:repeating-linear-gradient(90deg,var(--sage) 0 15px,transparent 15px 32px)}
 .dh h2{font:400 clamp(54px,11vw,104px)/.9 var(--serif);margin:0;letter-spacing:-.015em}
@@ -130,7 +133,7 @@ details.app[open] summary::after{content:"\2013"}
 .map-n{margin:8px 0 0;font-size:13px;color:var(--mute)}
 
 /* Lists */
-.blk{margin-top:clamp(64px,10vw,120px);padding-block:clamp(40px,6vw,64px);scroll-margin-top:64px}
+.blk{margin-top:clamp(64px,10vw,120px);padding-block:clamp(40px,6vw,64px);scroll-margin-top:104px}
 .blk.tint{background:var(--panel)}
 .blk h2{font:400 clamp(36px,6vw,52px)/1 var(--serif);margin:0 0 20px}
 .rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
@@ -147,7 +150,7 @@ a{color:var(--sea)}
 </head>
 <body>
 
-<header class="hero">
+<header class="hero" id="top">
 <img src="img/aerial.jpg" width="1171" height="876" alt="Vista aérea de la playa y la piscina del SLS Playa Mujeres">
 <div class="wrap">
 <h1><img src="img/logo-abuelo-8olly.png" width="1200" height="680" alt="80 Abuelo Solly"></h1>
@@ -156,9 +159,9 @@ a{color:var(--sea)}
 <span class="cnt" id="cnt"></span>
 </div>
 </header>
-<div class="stripes" aria-hidden="true"></div>
-
-<nav><div class="scroll">
+<nav>
+<div class="top"><a href="#top" aria-label="Ir arriba"><img src="img/logo-abuelo-8olly.png" width="1200" height="680" alt="80 Abuelo Solly"></a></div>
+<div class="scroll">
 <a href="#d20" data-d="2026-12-20">Dom 20</a>
 <a href="#d21" data-d="2026-12-21">Lun 21</a>
 <a href="#d22" data-d="2026-12-22">Mar 22</a>
